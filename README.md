@@ -1,0 +1,2 @@
+# yolo
+使用cursor进行yolo的使用，cursor是基于vscode研发的带ai的编程软件，更适合新手快速进行编程，门槛更低满足新人对yolo的认识和基础功能
